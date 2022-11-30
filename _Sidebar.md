@@ -13,3 +13,4 @@
   * method [resetEmulatedAutoIncrementID](./SQLiteConnection#method-resetEmulatedAutoIncrementID)
   * method [transaction](./SQLiteConnection#method-transaction)
   * method [truncate](./SQLiteConnection#method-truncate)
+* [class SQLiteQueryGenerator](./SQLiteQueryGenerator)
