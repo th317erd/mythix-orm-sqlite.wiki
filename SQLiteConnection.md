@@ -1,4 +1,4 @@
-# class `SQLiteConnection` extends `SQLConnectionBase` [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L14)
+# class `SQLiteConnection` extends [SQLConnectionBase](https://github.com/th317erd/mythix-orm-sql-base/wiki) [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L16)
 
 Mythix ORM connection driver for SQLite.
 
@@ -6,19 +6,19 @@ Mythix ORM connection driver for SQLite.
  and so gets most of its SQL functionality from its parent class.
 
 
-### **<a name="property-DefaultQueryGenerator"></a>static property `SQLiteConnection::DefaultQueryGenerator` = `SQLiteQueryGenerator`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L17)
+### **<a name="property-DefaultQueryGenerator"></a>static property `SQLiteConnection::DefaultQueryGenerator` = `SQLiteQueryGenerator`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L19)
 
 
 
 <br>
 
-### **<a name="property-dialect"></a>static property `SQLiteConnection::dialect` = `"sqlite"`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L15)
+### **<a name="property-dialect"></a>static property `SQLiteConnection::dialect` = `"sqlite"`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L17)
 
 
 
 <br>
 
-### **<a id="method-constructor"></a>method `SQLiteConnection::constructor`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `SQLiteConnection`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L36)
+### **<a id="method-constructor"></a>method `SQLiteConnection::constructor`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `SQLiteConnection`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L38)
 Create a new `SQLiteConnection` instance.
 
  **Arguments**:
@@ -43,7 +43,7 @@ Create a new `SQLiteConnection` instance.
 
 <br>
 
-### **<a id="method-enableForeignKeyConstraints"></a>method `SQLiteConnection::enableForeignKeyConstraints`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`enable`: `boolean`,<br>)** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L265)
+### **<a id="method-enableForeignKeyConstraints"></a>method `SQLiteConnection::enableForeignKeyConstraints`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`enable`: `boolean`,<br>)** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L267)
 Enable or disable foreign key constraints.
 
  This can be useful for example if you are truncating tables.
@@ -57,7 +57,7 @@ Enable or disable foreign key constraints.
 
 <br>
 
-### **<a id="method-exec"></a>method `SQLiteConnection::exec`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L286)
+### **<a id="method-exec"></a>method `SQLiteConnection::exec`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L288)
 Execute raw SQL, including multiple statements at once.
 
  Whereas [SQLiteConnection.query](./SQLiteConnection#user-content-method-query) can only execute
@@ -78,7 +78,7 @@ Execute raw SQL, including multiple statements at once.
 
 <br>
 
-### **<a id="method-formatResultsResponse"></a>method `SQLiteConnection::formatResultsResponse`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`columns`: `Array<object>`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`result`: `any`,<br>): `{ rows: Array<any>, columns: Array<string> }`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L438)
+### **<a id="method-formatResultsResponse"></a>method `SQLiteConnection::formatResultsResponse`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`columns`: `Array<object>`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`result`: `any`,<br>): `{ rows: Array<any>, columns: Array<string> }`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L440)
 Format the response from SQLite for a `SELECT`
  or `RETURNING` statement.
 
@@ -102,7 +102,7 @@ Format the response from SQLite for a `SELECT`
 
 <br>
 
-### **<a id="method-getDefaultOrder"></a>method `SQLiteConnection::getDefaultOrder`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `Map<string, { value: Field | Literal | string; direction: '+' | '-'; }>`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L150)
+### **<a id="method-getDefaultOrder"></a>method `SQLiteConnection::getDefaultOrder`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `Map<string, { value: Field | Literal | string; direction: '+' | '-'; }>`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L152)
 Get the default `ORDER` clause for a `SELECT` operation
  if none is specified by the user. This defaults to `ORDER "rowid" ASC`.
 
@@ -127,7 +127,7 @@ Get the default `ORDER` clause for a `SELECT` operation
 
 <br>
 
-### **<a id="method-getEmulatedAutoIncrementID"></a>method `SQLiteConnection::getEmulatedAutoIncrementID`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`field`: [Field](https://github.com/th317erd/mythix-orm/wiki/Field),<br>): `number`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L79)
+### **<a id="method-getEmulatedAutoIncrementID"></a>method `SQLiteConnection::getEmulatedAutoIncrementID`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`field`: [Field](https://github.com/th317erd/mythix-orm/wiki/Field),<br>): `number`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L81)
 Return the next ID for auto-increment emulation
  for the given `Model` and `field`.
 
@@ -150,7 +150,7 @@ Return the next ID for auto-increment emulation
 
 <br>
 
-### **<a id="method-pragma"></a>method `SQLiteConnection::pragma`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L250)
+### **<a id="method-pragma"></a>method `SQLiteConnection::pragma`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L252)
 Execute a `PRAGMA` statement in SQLite.
 
  **Example**:
@@ -171,7 +171,7 @@ Execute a `PRAGMA` statement in SQLite.
 
 <br>
 
-### **<a id="method-query"></a>method `SQLiteConnection::query`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L315)
+### **<a id="method-query"></a>method `SQLiteConnection::query`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`sql`: `string`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L317)
 A raw query interface for the SQLite database.
 
  This method is used internally to execute all
@@ -201,7 +201,7 @@ A raw query interface for the SQLite database.
 
 <br>
 
-### **<a id="method-resetEmulatedAutoIncrementID"></a>method `SQLiteConnection::resetEmulatedAutoIncrementID`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`field`: [Field](https://github.com/th317erd/mythix-orm/wiki/Field),<br>)** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L109)
+### **<a id="method-resetEmulatedAutoIncrementID"></a>method `SQLiteConnection::resetEmulatedAutoIncrementID`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`field`: [Field](https://github.com/th317erd/mythix-orm/wiki/Field),<br>)** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L111)
 Reset the emulated auto-incrementing id back
  to `1` for the specified `field`. This is called
  on table truncation operations.
@@ -217,12 +217,12 @@ Reset the emulated auto-incrementing id back
 
 <br>
 
-### **<a id="method-transaction"></a>method `SQLiteConnection::transaction`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`callback`: `(connection: SQLiteConnection) => any`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L382)
+### **<a id="method-transaction"></a>method `SQLiteConnection::transaction`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`callback`: `(connection: SQLiteConnection) => any`,<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `any`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L384)
 This method will start a transaction, or, if a transaction
- is already active, will instead start a SAVEPOINT.
+ is already active, will instead start a `SAVEPOINT`.
 
  If an error is thrown in the provided `callback`, then the
- transaction or SAVEPOINT will be automatically rolled back.
+ transaction or `SAVEPOINT` will be automatically rolled back.
  If the `callback` provided returns successfully, then the
  transaction will be committed automatically for you.
 
@@ -230,7 +230,7 @@ This method will start a transaction, or, if a transaction
   * `callback`: `(connection: SQLiteConnection) => any`
 
        The transaction connection is passed to this callback as soon as
-            the transaction or SAVEPOINT is started. This often isn't needed
+            the transaction or `SAVEPOINT` is started. This often isn't needed
             if the global [AsyncLocalStorage](https://github.com/th317erd/mythix-orm/wiki/AsyncStore) context is supported and in-use
             (the default). If the [AsyncLocalStorage](https://github.com/th317erd/mythix-orm/wiki/AsyncStore) context is not in-use,
             then this `connection` **must** be passed all the way through all
@@ -243,7 +243,7 @@ This method will start a transaction, or, if a transaction
             `DEFERRED`, or `IMMEDIATE`. To understand what these do, refer to the [SQLite documentation](https://www.sqlite.org/lang_transaction.html).
        | Option | Type | Default Value | Description |
        | ------ | ---- | ------------- | ----------- |
-       | `connection` | `SQLiteConnection` | `undefined` | The connection to use for the operation. This is generally only needed if you are already inside a transaction, and need to supply the transaction connection to start a sub-transaction (a SAVEPOINT). |
+       | `connection` | `SQLiteConnection` | `undefined` | The connection to use for the operation. This is generally only needed if you are already inside a transaction, and need to supply the transaction connection to start a sub-transaction (a `SAVEPOINT`). |
        | `lock | [Lock Mode](https://github.com/th317erd/mythix-orm/wiki/ConnectionBase#method-getLockMode) | `undefined` | Specify the lock mode for the transaction. See [ConnectionBase.getLockMode](https://github.com/th317erd/mythix-orm/wiki/ConnectionBase#method-getLockMode) for more information. |
 
  **Return value**: `any`
@@ -253,7 +253,7 @@ This method will start a transaction, or, if a transaction
 
 <br>
 
-### **<a id="method-truncate"></a>method `SQLiteConnection::truncate`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `number`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L460)
+### **<a id="method-truncate"></a>method `SQLiteConnection::truncate`(<br>&nbsp;&nbsp;&nbsp;&nbsp;`Model`: class [Model](https://github.com/th317erd/mythix-orm/wiki/Model),<br>&nbsp;&nbsp;&nbsp;&nbsp;`options`?: `object`,<br>): `number`** [📜](https://github.com/th317erd/mythix-orm-sqlite/blob/main/lib/sqlite-connection.js#L462)
 Truncate a table. SQLite doesn't have a `TRUNCATE`
  statement, so instead this simply calls `DELETE FROM ...`
  to delete all rows from the table, truncating it. If
